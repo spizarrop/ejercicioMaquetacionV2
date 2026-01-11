@@ -1,0 +1,158 @@
+/* Restablezco los estilos navegador */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+/* =============================[ Layout ]============================= */
+header {
+    width: 1220px; /* 1220px / (resolución) */
+    height: 16.6666vh; /* 100px / 600px */
+    padding: 0 20px 0 20px; /* 0 20px/(resolución) 0 20px/(resolución) */
+    background-color: #cccccc;
+}
+
+body {
+    width: 1260px; /* 1260px / (resolución) */
+    height: 100vh; /* 600px / 600px */
+    margin: 0 auto 0 auto;
+    background-color: #333333;
+}
+
+#contenedor {
+    width: 1260px; /* 1260px / (resolución) */
+    display: flow-root;
+    background-color: #FF6961;
+}
+
+footer {
+    width: 1260px; /* 1260px / (resolución) */
+    height: 16.6666vh; /* 100px / 600px */
+    background-color: #cccccc;
+}
+
+/* =============================[ Contenido ]============================= */
+/* HEADER */
+header h1 {
+    height: 8.3333vh; /* 50px / 600px */
+    line-height: 8.3333vh; /* 50px / 600px */
+    text-align: center;
+}
+
+header nav {
+    width: 100%; /* 1220px / 1220px */
+    height: 8.3333vh; /* 50px / 600px */
+    background-color: #999999;
+}
+
+header #nav-izq {
+    float: left;
+}
+
+header #nav-der {
+    float: right;
+}
+
+header nav li {
+    display: block;
+    float: left;
+    width: 100px;
+    height: 8.3333vh; /* 50px / 600px */
+    line-height: 8.3333vh; /* 50px / 600px */
+    text-align: center;
+    color: black;
+}
+
+/* MAIN */
+main {
+    float: left;
+    width: 61.90%; /* 780px / 1260px */
+    height: 61.6666vh; /* 370px / 600px */
+    padding: 5vh 0.79% 0 0.79%; /* 30px/600px 10px/1260px 0 10px/1260px */
+    margin: 0 1.58% 0 1.58%; /* 0 20px/1260px 0 20px/1260px */
+    background-color: #C0C0C0;
+}
+
+main #cajaIzquierda p{
+    margin-bottom: 4em; /* 4 veces tamaño de la letra de su contenedor */
+}
+
+main form {
+    padding: 1em 0 0 8.97%; /* 1em 0 0 70px/780px */
+    background-color: #cccccc;
+}
+
+main form input[type="text"] {
+    display: block;
+    width: 68.56%; /* 486.8px / 710px */
+    padding-left: 1.40%; /* 10px / 710px */
+    margin-bottom: 3.3333vh; /* 20px / 600px */
+}
+
+main form button[type="submit"] {
+    width: 21.12%; /* 150px / 710px */
+    height: 2em;
+    background-color: #D8D8D8;
+}
+
+/* ASIDE */
+aside {
+    float: left;
+    width: 29.36%; /* 370px / 1260px */
+    height: 58.3333vh; /* 350px / 600px */
+    padding: 8.3333vh 0 0 2.38%; /* 50px/600px 0 0 30px/1260px */
+    margin: 0 1.58% 0 0; /* 0 20px/1260px 0 0 */
+    background-color: #C0C0C0;
+}
+
+aside #cajaImagen{
+    width: 40.54%; /* 150px / 370px */
+}
+
+aside #cajaImagen img{
+    width: 100%;
+    height: auto;
+}
+
+/* ===================== [ Media Query Móvil ] ===================== */
+@media (max-width: 768px) {
+    
+    /* Hago que todo ocupe el ancho total de la pantalla */
+    body, header, #contenedor, footer {
+        width: 100%;
+    }
+
+    /* Quito los floats para que las cajas se pongan una debajo de otra */
+    main, aside, header #nav-izq, header #nav-der {
+        float: none;
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    /* Ajusto el header para que no tenga altura fija */
+    header {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    header nav {
+        height: auto;
+    }
+
+    header nav li {
+        float: none;
+        width: 100%;
+    }
+
+    /* Ajusto el Main y el Aside */
+    main, aside {
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box; /* Esto es para que el padding no sume ancho extra */
+    }
+
+    main form input[type="text"] {
+        width: 90%;
+    }
+}

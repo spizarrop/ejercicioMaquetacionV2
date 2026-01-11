@@ -115,7 +115,9 @@ aside #cajaImagen img{
     height: auto;
 }
 
-/* ===================== [ Media Query Móvil ] ===================== */
+/* ===================== [ Media Query ] ===================== */
+/* Para adaptar el diseño cuando la pantalla sea menor a 768px (tablets y móviles) 
+   para que el contenido se apile verticalmente y ocupe el ancho disponible. */
 @media (max-width: 768px) {
     
     /* Hago que todo ocupe el ancho total de la pantalla */

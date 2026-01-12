@@ -7,27 +7,27 @@
 
 /* =============================[ Layout ]============================= */
 header {
-    width: 1220px; /* 1220px / (resolución) */
+    width: 96.82%; /* 1220px / 1260px */
     height: 16.6666vh; /* 100px / 600px */
-    padding: 0 20px 0 20px; /* 0 20px/(resolución) 0 20px/(resolución) */
+    padding: 0 1.58% 0 1.58%; /* 0 20px/1260px 0 20px/1260px */
     background-color: #cccccc;
 }
 
 body {
-    width: 1260px; /* 1260px / (resolución) */
+    width: 88.42%; /* 1260px / 1425px(resolución) */
     height: 100vh; /* 600px / 600px */
-    margin: 0 auto 0 auto;
+    margin: 45px auto 0 auto;
     background-color: #333333;
 }
 
 #contenedor {
-    width: 1260px; /* 1260px / (resolución) */
+    width: 100%; /* 1260px / 1260px */
     display: flow-root;
     background-color: #FF6961;
 }
 
 footer {
-    width: 1260px; /* 1260px / (resolución) */
+    width: 100%; /* 1260px / 1260px */
     height: 16.6666vh; /* 100px / 600px */
     background-color: #cccccc;
 }
